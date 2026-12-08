@@ -81,6 +81,7 @@ a.pill { display: inline-block; }
 .affil span:first-child { padding-left: 0; border-left: none; }
 .home p { text-align: justify; hyphens: auto; color: var(--soft); }
 .home p + p { margin-top: 16px; }
+.home p.interests { text-align: left; font-size: .93rem; }
 .portrait { width: 250px; aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: var(--line); box-shadow: 0 10px 30px rgba(0,0,0,.12); display: flex; align-items: center; justify-content: center; }
 .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 .portrait .ph { font-size: 3rem; font-weight: 200; letter-spacing: .1em; color: var(--muted); }

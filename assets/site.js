@@ -14,11 +14,11 @@ const SITE = {
 // Menu: [page file, label]. Add, remove or reorder pages here.
 const MENU = [
   ["index.html", "Home"],
-  ["bio.html", "Bio"],
   ["research.html", "Research"],
   ["experience.html", "Experience"],
   ["international.html", "International"],
   ["education.html", "Education"],
+  ["conferences.html", "Conferences"],
   ["cv.html", "CV"]
 ];
 

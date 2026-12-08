@@ -6,12 +6,12 @@ A clean, academic-style personal website for GitHub Pages. Plain HTML and CSS: n
 
 | File | Page |
 |---|---|
-| `index.html` | Home: short introduction, photo, news |
-| `bio.html` | Biography, profile (bio data), interests, skills, languages |
-| `research.html` | Master's thesis, research projects, policy research (with Abstract buttons) |
+| `index.html` | Home: introduction, interests, photo, news |
+| `research.html` | Thesis, research projects, policy research, social impact project |
 | `experience.html` | Work experience, internships, volunteering and leadership |
 | `international.html` | International experience by country |
 | `education.html` | Degrees, scholarships, certificates |
+| `conferences.html` | Conferences attended |
 | `cv.html` | Full CV (view and download) |
 
 ## Put it online
