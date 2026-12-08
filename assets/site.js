@@ -16,8 +16,8 @@ const MENU = [
   ["index.html", "Home"],
   ["research.html", "Research"],
   ["experience.html", "Experience"],
-  ["international.html", "International"],
   ["education.html", "Education"],
+  ["international.html", "International"],
   ["conferences.html", "Conferences"],
   ["cv.html", "CV"]
 ];
