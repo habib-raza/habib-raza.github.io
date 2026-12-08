@@ -6,6 +6,7 @@ const SITE = {
   name: "Habib Raza",
   tagline: "Finance · Public Policy · Development",
   email: "habibraza4492@gmail.com",
+  schoolEmail: "habib.raza@kdis.ac.kr",
   linkedin: "https://www.linkedin.com/in/habib-raza",
   location: "Sejong, Republic of Korea",
   cv: "files/Habib_Raza_CV.pdf"
@@ -40,18 +41,20 @@ const MENU = [
   const i = {
     mail: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
     in: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>',
+    cap: '<svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v5"/></svg>',
     pin: '<svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
     doc: '<svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>'
   };
   const footer = document.createElement("footer");
   footer.className = "site-footer";
   footer.innerHTML =
-    `<div class="social">
-       <a href="mailto:${SITE.email}">${i.mail}${SITE.email}</a>
-       <a href="${SITE.linkedin}" target="_blank" rel="noopener">${i.in}LinkedIn</a>
-       <a href="${SITE.cv}" target="_blank">${i.doc}CV</a>
-       <span class="loc">${i.pin}${SITE.location}</span>
+    `<div class="icons">
+       <a href="mailto:${SITE.email}" data-tip="${SITE.email}" aria-label="Email ${SITE.email}">${i.mail}</a>
+       <a href="mailto:${SITE.schoolEmail}" data-tip="${SITE.schoolEmail} (KDI School)" aria-label="Email ${SITE.schoolEmail}">${i.cap}</a>
+       <a href="${SITE.linkedin}" target="_blank" rel="noopener" data-tip="LinkedIn" aria-label="LinkedIn">${i.in}</a>
+       <a href="${SITE.cv}" target="_blank" data-tip="CV" aria-label="CV">${i.doc}</a>
      </div>
+     <div class="loc">${i.pin}${SITE.location}</div>
      <div class="copy">© ${new Date().getFullYear()} ${SITE.name}</div>`;
   document.body.append(footer);
 
