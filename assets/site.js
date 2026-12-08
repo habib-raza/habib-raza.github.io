@@ -5,8 +5,7 @@
 const SITE = {
   name: "Habib Raza",
   tagline: "Finance · Public Policy · Development",
-  email: "habibraza4492@gmail.com",
-  schoolEmail: "habib.raza@kdis.ac.kr",
+  email: "habib.raza@kdis.ac.kr",
   linkedin: "https://www.linkedin.com/in/habib-raza",
   location: "Sejong, Republic of Korea",
   cv: "files/Habib_Raza_CV.pdf"
@@ -50,7 +49,6 @@ const MENU = [
   footer.innerHTML =
     `<div class="icons">
        <a href="mailto:${SITE.email}" data-tip="${SITE.email}" aria-label="Email ${SITE.email}">${i.mail}</a>
-       <a href="mailto:${SITE.schoolEmail}" data-tip="${SITE.schoolEmail} (KDI School)" aria-label="Email ${SITE.schoolEmail}">${i.cap}</a>
        <a href="${SITE.linkedin}" target="_blank" rel="noopener" data-tip="LinkedIn" aria-label="LinkedIn">${i.in}</a>
        <a href="${SITE.cv}" target="_blank" data-tip="CV" aria-label="CV">${i.doc}</a>
      </div>
