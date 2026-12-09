@@ -8,7 +8,8 @@ const SITE = {
   email: "habib.raza@kdis.ac.kr",
   linkedin: "https://www.linkedin.com/in/habib-raza",
   location: "Sejong, Republic of Korea",
-  cv: "files/Habib_Raza_CV.pdf"
+  cv: "files/Habib_Raza_CV.pdf",
+  goatcounter: "habib"            // visitor statistics at https://habib.goatcounter.com
 };
 
 // Menu: [page file, label]. Add, remove or reorder pages here.
@@ -78,4 +79,13 @@ const MENU = [
       b.classList.toggle("open");
     });
   });
+
+  // visitor statistics (GoatCounter: no cookies, no personal data)
+  if (SITE.goatcounter) {
+    const gc = document.createElement("script");
+    gc.async = true;
+    gc.src = "https://gc.zgo.at/count.js";
+    gc.setAttribute("data-goatcounter", `https://${SITE.goatcounter}.goatcounter.com/count`);
+    document.body.append(gc);
+  }
 })();
