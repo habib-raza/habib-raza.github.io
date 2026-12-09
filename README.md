@@ -6,7 +6,7 @@ A clean, academic-style personal website for GitHub Pages. Plain HTML and CSS: n
 
 | File | Page |
 |---|---|
-| `index.html` | Home: introduction, interests, photo, news |
+| `index.html` | Home: introduction, interests, photo, recent updates |
 | `research.html` | Thesis, research projects, policy research, social impact project |
 | `experience.html` | Work experience, internships, volunteering and leadership |
 | `international.html` | International experience by country |
@@ -29,5 +29,5 @@ A clean, academic-style personal website for GitHub Pages. Plain HTML and CSS: n
 - **Name, email, LinkedIn, menu:** top of `assets/site.js`. Changes every page at once.
 - **Add a paper or project:** in `research.html`, copy one `<article class="item"> … </article>` block. Instructions are written inside the file, including how to add a **Paper** button and how to switch on **Working Papers** and **Work in Progress** sections.
 - **Add a job or role:** in `experience.html`, copy one `<article class="item"> … </article>` block.
-- **Add news:** in `index.html`, add a new line at the top of the News list.
+- **Add updates:** in `index.html`, add a new line at the top of the Recent Updates list.
 - **Colours:** top of `assets/style.css`.
